@@ -1,0 +1,22 @@
+{
+  "name": "node_express_circuit_breaker",
+  "version": "1.0.0",
+  "description": "A Node.js project demonstrating the use of a circuit breaker with Express and Opossum",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["node", "express", "circuit breaker", "opossum"],
+  "author": "Dr. Moxdroid",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "opossum": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
